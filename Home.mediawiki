@@ -9,3 +9,4 @@ To download a binary... please wait a bit :-)
 
 For users who intend to tune genlab or to contribute, see:
 * [[setup a development machine for genlab]]
+* [[generate packages versions]]
