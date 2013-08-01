@@ -1,5 +1,10 @@
 Welcome to the genlab wiki!
 
+== users ==
+
+To download a binary... please wait a bit :-)
+
+
 == developers ==
 
 For users who intend to tune genlab or to contribute, see:
