@@ -3,5 +3,7 @@ This guide explains how to generate the binary distribution files. If you are no
 == prerequires ==
 
 Install the delta pack:
-* install the plugins "Eclipse RCP Target Components" and "Equinox Target Components"
+* install the plugins "Eclipse RCP Target Components" and "Equinox Target Components" (use the "install new software" utility, and use the "the eclipse update site" as a distant repository)
+
+
 
