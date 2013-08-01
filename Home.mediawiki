@@ -1,0 +1,6 @@
+Welcome to the genlab wiki!
+
+== developers ==
+
+For users who intend to tune genlab or to contribute, see:
+* [[setup a development machine for genlab]]
