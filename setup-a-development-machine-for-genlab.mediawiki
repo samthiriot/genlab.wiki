@@ -29,7 +29,16 @@ now start eclipse Juno RCP; as a workspace, select ~/workspaceJunoRCP/genlab (NO
 Once Eclipse is launched: File -> Import -> Existing Projects into workspace
 and select all the genlab plugins
 
-To be able to push:
+=== prepare GIT for push ===
+
+You first require a github account.
+
+Define your username and password:
+ 
+ $ git config --global user.name "My name"
+ $ git config --global user.email "me@here.com"
+
+To be able to push, update the URL:
  
  git remote set-url origin https://<YOUR_USERNAME>@github.com/samthiriot/genlab.git
 
