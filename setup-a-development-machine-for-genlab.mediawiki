@@ -11,16 +11,16 @@ If you are willing to contribute to genlab, you may use this configuration
 create (or move to) the directory which will contain your genlab workspace, for instance:
  
  $ cd ~/workspaceJunoRCP
- 
- 
-clone the repo:
 
- $ git clone https://github.com/samthiriot/genlab.git
+
+clone the repo:
  
+  $ git clone https://github.com/samthiriot/genlab.git
+
 
 move into it:
-
- cd ~/workspaceJunoRCP/genlab
+ 
+ $ cd ~/workspaceJunoRCP/genlab
 
 now start eclipse Juno RCP; as a workspace, select ~/workspaceJunoRCP/genlab (NOT ~/workspaceJunoRCP/). 
 
