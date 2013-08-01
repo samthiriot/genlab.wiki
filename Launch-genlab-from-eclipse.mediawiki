@@ -1,0 +1,12 @@
+There are two genlab applications:
+* batch or headless
+* GUI
+
+== GUI ==
+
+In the "genlab.gui" plugin open "genlab.product", then:
+* first tab, hit "synchronize"
+* second tab, hit "add required plugins"
+* first tab, click "launch as an Eclipse application"
+
+(later, a run configuration will be added in the standard toolbar)
