@@ -5,6 +5,7 @@ If you are willing to contribute to genlab, you may use this configuration
 * a Linux machine
 * install a recent Sun JVM (more than version 6)
 * install Eclipse Juno for RCP and RAP
+* add the graphiti plugin (from the install software utility): Graphiti, Graphiti SDK, Graphiti Export, Graphiti Tools
 
 == retrieve a copy of the repository ==
 
