@@ -6,7 +6,7 @@ If you are willing to contribute to genlab, you may use this configuration
 * install a recent Sun JVM (more than version 6)
 * install Eclipse Juno for RCP and RAP
 * add the graphiti plugins (from the install software utility): Graphiti, Graphiti SDK, Graphiti Export, Graphiti Tools
-* add the EMF plugin: "EMF - Eclipse Modeling Framework SDK"
+* add the EMF plugins: "EMF - Eclipse Modeling Framework SDK" and "EMF Model Transaction Framework SDK"
 
 == retrieve a copy of the repository ==
 
