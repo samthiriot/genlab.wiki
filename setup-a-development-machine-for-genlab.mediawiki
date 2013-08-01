@@ -9,8 +9,8 @@ If you are willing to contribute to genlab, you may use this configuration
 == retrieve a copy of the repository ==
 
 create (or move to) the directory which will contain your genlab workspace, for instance:
-
- $ cd ~/workspaceJunoRCP
+ cd ~/workspaceJunoRCP
+ 
  
 clone the repo:
  $ git clone https://github.com/samthiriot/genlab.git
