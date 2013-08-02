@@ -1,3 +1,3 @@
 == "unknown symbol [...]" ==
 
-problem with the igraph native library.
+problem with the igraph native library. The wrong library is loaded. This probably means the igraph library packaged with genlab was not loaded, but another one was loaded instead. Report this problem !
