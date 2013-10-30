@@ -8,6 +8,11 @@ If you are willing to contribute to genlab, you may use this configuration
 * add the graphiti plugins (from the install software utility): Graphiti, Graphiti SDK, Graphiti Export, Graphiti Tools
 * add the EMF plugins: "EMF - Eclipse Modeling Framework SDK" and "EMF Model Transaction Framework SDK"
 
+you may also install:
+* graphviz
+
+
+
 == retrieve a copy of the repository ==
 
 create (or move to) the directory which will contain your genlab workspace, for instance:
