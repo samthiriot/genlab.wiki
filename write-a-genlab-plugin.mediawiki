@@ -55,6 +55,11 @@ Tab "dependancies", in "required plugins":
 ** genlab.examples,
 ** genlab.gui
 
+
+== standard modifications to activators ==
+
+TODO
+
 == declare your plugin so it will be known by genlab ==
 
 
