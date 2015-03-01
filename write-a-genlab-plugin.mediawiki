@@ -54,3 +54,19 @@ Tab "dependancies", in "required plugins":
 * for GUI plugins, add:
 ** genlab.examples,
 ** genlab.gui
+
+== declare your plugin so it will be known by genlab ==
+
+
+=== for GUI ===
+
+in the plugin genlab.gui, open genlab.product;
+* in "dependancies", add you plugin, then click "add required plugins"
+* then in "overview", click "synchronize". 
+* then "run as an application"
+
+Your plugin should appear in the log. Else you are entering in a debugging loop (good luck !)
+
+
+=== for batch ===
+TODO
