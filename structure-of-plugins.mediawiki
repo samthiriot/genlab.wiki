@@ -4,6 +4,7 @@ Some core components:
 
 Some core components when developing graphic plugins (that is, displaying something in a GUI, and unable to run without graphical interface)
 * genlab.gui : the basic windows in genlab, etc.
+* genlab.graphiti: the graph view and editing of workflows
 * genlab.examples :defines the concepts for genlab examples and enables other plugins to 
 
 THen, many contribution packages. They do rely on these basic packages:
