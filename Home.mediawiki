@@ -8,7 +8,14 @@ To download a binary... please wait a bit :-)
 
 == developers ==
 
-For users who intend to tune genlab or to contribute, see:
+For users who intend to tune genlab or to contribute.
+
+=== Basics ===
+
 * [[setup a development machine for genlab]]
 * [[launch genlab from eclipse]]
+* [[structure of plugins]]
+* [[write a genlab plugin]] (or understand how these components do work !)
+
+=== Advanced ===
 * [[generate packages versions]]
