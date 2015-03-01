@@ -1,0 +1,14 @@
+== Introduction ==
+
+Genlab is based on Eclipse. It means we do reuse the look&feel, basic components, available plugins from Eclipse. Contributing to Genlab thus requires the understanding of the eclipse plugin structure, and of some other eclipse aspects.
+
+=== Ideally, read first ===
+To read more about eclipse plugins, see some of these articles:
+* http://eclipse.org/articles/Article-Your%20First%20Plug-in/YourFirstPlugin.html
+* http://www.eclipse.org/articles/Article-PDE-does-plugins/PDE-intro.html 
+* http://www.ibm.com/developerworks/library/os-eclipse-plugindev1/index.html
+* http://www.onjava.com/pub/a/onjava/2005/02/09/eclipse.html
+* http://www.ibm.com/developerworks/opensource/library/os-ecplug/
+* http://www.ibm.com/developerworks/library/os-ecplug/
+
+== in practice ==
