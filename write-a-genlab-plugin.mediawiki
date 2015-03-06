@@ -59,6 +59,7 @@ Tab "dependancies", in "required plugins":
 == standard modifications to activators ==
 
 Activators should implement in Genlab:
+* make them implement IGenlabPlugin
 * public static final String getName()
 * public static final String getDescription()
 * in the start() function, add a GLLogger.infoTech("Initializing plugin XXX;, it provides YYY")
