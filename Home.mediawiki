@@ -13,6 +13,7 @@ For users who intend to tune genlab or to contribute.
 === Basics ===
 
 * [[setup a development machine for genlab]]
+* [[refresh the eclipse workspace after pulling changes from git]]
 * [[launch genlab from eclipse]]
 * [[structure of plugins]]
 * [[write a genlab plugin]] (or understand how these components do work !)
