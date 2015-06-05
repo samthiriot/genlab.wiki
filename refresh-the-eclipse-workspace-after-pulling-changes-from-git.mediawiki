@@ -1,0 +1,16 @@
+Everytime you pull changes from the distant repository, inconsistencies appear between what eclipse knows in the directory, and the novel state of files updated by git. 
+
+As a consequence:
+* '''add novel projects''': if novel plugins where added in the repository (quiet rare): 
+** go to File>Import>Existing projects Into workspace
+** select the workspace as the base directory
+** check the novel plugins so they will be imported (that is, detected by Eclipse)
+* '''refresh file status''': in the navigator (left tree view of java packages and projects):
+** select all
+** do F5 or File>Refresh
+* '''refresh compiled code''': do Project>clean, "clean all projects"
+* '''refresh the launch parameters'''
+** in the project genlab.gui, open the genlab_gui.product
+** in the first tab, click "Synchronize"
+
+That's all. 
