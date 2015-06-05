@@ -12,5 +12,6 @@ As a consequence:
 * '''refresh the launch parameters'''
 ** in the project genlab.gui, open the genlab_gui.product
 ** in the first tab, click "Synchronize"
+** as some versions of Eclipse don't actually synchronize, restart the product from this product properties page and not the run button: use "launch as an Eclipse application" or "debug as an Eclipse application"
 
 That's all. 
