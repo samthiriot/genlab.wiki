@@ -4,9 +4,10 @@ If you are willing to contribute to genlab, you may use this configuration
 
 * a Linux machine
 * install a recent Sun JVM (more than version 7)
-* install Eclipse Kepler for RCP and RAP
-* add the graphiti plugins (from the install software utility): Graphiti, Graphiti SDK, Graphiti Export, Graphiti Tools
-* add the EMF plugins: "EMF - Eclipse Modeling Framework SDK" and "EMF Model Transaction SDK"
+* install Eclipse Mars for RCP and RAP
+* install (from help/install new software) 
+** the graphiti plugins (from the install software utility): Graphiti, Graphiti SDK, Graphiti Export, Graphiti Tools
+** add the EMF plugins: "EMF - Eclipse Modeling Framework SDK" and "EMF Model Transaction SDK"
 
 you may also install:
 * graphviz
