@@ -8,6 +8,7 @@ If you are willing to contribute to genlab, you may use this configuration
 * install (from help/install new software) 
 ** the graphiti plugins (from the install software utility): Graphiti, Graphiti SDK, Graphiti Export, Graphiti Tools
 ** add the EMF plugins: "EMF - Eclipse Modeling Framework SDK" and "EMF Model Transaction SDK"
+** add Java Development Tools
 
 you may also install:
 * graphviz
