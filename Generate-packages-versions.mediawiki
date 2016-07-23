@@ -17,3 +17,4 @@ From the product you want to export (like genlab.gui/genlab.product), hit "produ
 * change the name from "eclipse" to "genlab"
 * check "export for multiple platforms"
 
+If error "In plugin XXX the value for YYY is not defined" => got to the corresponding plugin, open product, edit build.properties, remove all lines that finish as a faulty assignation. 
